@@ -96,6 +96,17 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 .wm{position:fixed;inset:0;z-index:35;pointer-events:none;opacity:.12;
  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='340' height='200'%3E%3Ctext x='20' y='120' transform='rotate(-25 170 100)' font-family='Arial' font-size='22' font-weight='700' fill='%238e3556'%3EPREVIEW %C2%B7 Designed by Adnan%3C/text%3E%3C/svg%3E")}
 @media print{body *{display:none!important}body::after{content:"Preview only. Contact Adnan to purchase this website.";display:block;padding:40px;font:20px sans-serif}}
+
+.book{background:linear-gradient(180deg,var(--cream),var(--blush))}
+.bform{background:#fff;border:1px solid var(--line);border-radius:26px;padding:30px;max-width:640px;margin:36px auto 0;text-align:start;box-shadow:0 18px 44px rgba(142,53,86,.08);display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:600px){.bform{grid-template-columns:1fr;padding:22px}}
+.bform label{display:block;font-size:.86rem;font-weight:600;color:var(--rose-d);margin-bottom:6px}
+.bform .full{grid-column:1/-1}
+.bform input,.bform select,.bform textarea{width:100%;font:inherit;font-size:1rem;padding:12px 14px;border:1.5px solid var(--line);border-radius:14px;background:var(--cream);color:var(--ink);-webkit-user-select:text;user-select:text}
+.bform input:focus,.bform select:focus,.bform textarea:focus{outline:none;border-color:var(--rose)}
+.bform button{grid-column:1/-1;border:0;cursor:pointer;justify-content:center;font-size:1.02rem;padding:15px}
+.bform .note{grid-column:1/-1;font-size:.82rem;color:var(--muted);text-align:center}
+.bform .err{grid-column:1/-1;color:#b42318;font-size:.86rem;display:none;text-align:center}
 </style>
 </head>
 <body oncontextmenu="return false">
@@ -108,6 +119,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
     <div class="links">
       <a href="#services" class="hide-sm" data-i="navSvc">Services</a>
       <a href="#reviews" class="hide-sm" data-i="navRev">Reviews</a>
+      <a href="#book" class="hide-sm" data-i="navBook">Book</a>
       <a href="#visit" class="hide-sm" data-i="navVisit">Visit</a>
       <button class="lang" id="langBtn" type="button">العربية</button>
     </div>
@@ -179,6 +191,24 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
   </div>
 </section>
 
+<section id="book" class="book">
+  <div class="wrap center">
+    <div class="eyebrow" data-i="bkEyebrow">Online booking</div>
+    <h2 data-i="bkTitle">Book your appointment in 30 seconds</h2>
+    <p class="sub" data-i="bkSub">Pick a service and a time. Your request goes straight to our WhatsApp and we confirm it with you.</p>
+    <form class="bform" id="bform" novalidate>
+      <div class="full"><label for="bName" data-i="bkName">Your name</label><input id="bName" autocomplete="name" required></div>
+      <div class="full"><label for="bSvc" data-i="bkSvc">Service</label><select id="bSvc"></select></div>
+      <div><label for="bDate" data-i="bkDate">Day</label><input id="bDate" type="date" required></div>
+      <div><label for="bTime" data-i="bkTime">Time</label><select id="bTime"></select></div>
+      <div class="full"><label for="bNote" data-i="bkNote">Notes (optional)</label><textarea id="bNote" rows="2"></textarea></div>
+      <div class="err" id="bErr" data-i="bkErr">Please add your name and pick a day.</div>
+      <button class="btn wa" type="submit" data-i="bkSend">Send booking on WhatsApp</button>
+      <div class="note" data-i="bkFoot">Open daily, 1 PM to 10 PM · Ladies only</div>
+    </form>
+  </div>
+</section>
+
 <section id="visit" style="padding-top:10px">
   <div class="wrap">
     <div class="eyebrow" data-i="visitEyebrow">Visit us</div>
@@ -202,7 +232,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
   <div class="wrap">
     <div class="cta">
       <div><h2 data-i="ctaTitle">Treat yourself today</h2><p data-i="ctaSub">Send us a WhatsApp and we'll book a time that suits you.</p></div>
-      <a class="btn" href="https://wa.me/966552270093?text=Hello%2C%20I%20would%20like%20to%20book%20an%20appointment" target="_blank" rel="noopener" data-i="ctaBook2">Book an appointment</a>
+      <a class="btn" href="#book" data-i="ctaBook2">Book an appointment</a>
     </div>
   </div>
 </section>
@@ -235,6 +265,9 @@ r3:"الصالون حلو ونظيف، قصيت شعري وسويت استشوا
 visitEyebrow:"زورونا",visitTitle:"تجدينا في المعذر",addrH:"العنوان",addr:"بالقرب من ٣٠٧٥ طريق الأمير سلطان بن عبدالعزيز، المعذر الشمالي، الرياض",
 phoneH:"الحجز",hoursH:"أوقات العمل",dir:"احصلي على الاتجاهات",mapBtn:"📍 افتحي صالون ماربا في خرائط قوقل",
 ctaTitle:"دلّلي نفسك اليوم",ctaSub:"أرسلي لنا واتساب ونحجز لك الوقت المناسب.",ctaBook2:"احجزي موعدك",
+bkEyebrow:"الحجز أونلاين",bkTitle:"احجزي موعدك في ٣٠ ثانية",bkSub:"اختاري الخدمة والوقت، ويوصل طلبك مباشرة على واتساب ونأكد معك الموعد.",
+bkName:"اسمك",bkSvc:"الخدمة",bkDate:"اليوم",bkTime:"الوقت",bkNote:"ملاحظات (اختياري)",bkErr:"فضلاً اكتبي اسمك واختاري اليوم.",
+bkSend:"أرسلي الحجز عبر واتساب",bkFoot:"مفتوح يوميًا من ١ ظهرًا إلى ١٠ مساءً · للسيدات فقط",navBook:"احجزي",
 foot:"صالون ماربا للتزيين النسائي · المعذر الشمالي، الرياض"};
 const EN={};document.querySelectorAll('[data-i]').forEach(e=>EN[e.dataset.i]=e.innerHTML);
 const DAYS={en:["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],ar:["الأحد","الإثنين","الثلاثاء","الأربعاء","الخميس","الجمعة","السبت"]};
@@ -248,13 +281,31 @@ function render(){
  const t=now().getDay();
  document.getElementById('hours').innerHTML=[6,0,1,2,3,4,5].map(j=>`<tr class="${j===t?'today':''}"><td>${DAYS[lang][j]}</td><td dir="ltr">1:00 PM – 10:00 PM</td></tr>`).join('');
  const s=document.getElementById('status'),o=open();s.className="status "+(o?"on":"off");
+ fillBook();
  s.textContent=o?(lang==="ar"?"● مفتوح الآن":"● Open now"):(lang==="ar"?"مغلق الآن · يفتح ١ ظهرًا":"Closed now · opens 1 PM");
 }
+
+const SVC={en:["Haircut & blow-dry","Blow-dry only","Hair colour","Root touch-up","Manicure & pedicure","Gel nails","Makeup & hairstyling","Lashes & brows","Facial / skin cleansing","Waxing","Other (write in notes)"],
+ar:["قص واستشوار","استشوار فقط","صبغة شعر","صبغة جذور","مناكير وباديكير","أظافر جل","مكياج وتسريحة","رموش وحواجب","تنظيف بشرة","إزالة شعر","أخرى (اكتبيها في الملاحظات)"]};
+function slots(){const o=[];for(let h=13;h<22;h++)for(const m of[0,30]){const H=h>12?h-12:h;o.push({v:`${h}:${m?"30":"00"}`,en:`${H}:${m?"30":"00"} PM`,ar:`${H}:${m?"30":"00"} م`})}return o}
+function fillBook(){const sv=document.getElementById('bSvc'),ti=document.getElementById('bTime'),a=sv.selectedIndex,b=ti.selectedIndex;
+ sv.innerHTML=SVC[lang].map((x,i)=>`<option value="${i}">${x}</option>`).join('');
+ ti.innerHTML=slots().map((x,i)=>`<option value="${i}">${x[lang]}</option>`).join('');
+ if(a>=0)sv.selectedIndex=a;if(b>=0)ti.selectedIndex=b;
+ const d=document.getElementById('bDate'),t=now();const iso=x=>x.getFullYear()+"-"+String(x.getMonth()+1).padStart(2,"0")+"-"+String(x.getDate()).padStart(2,"0");d.min=iso(t);if(!d.value)d.value=iso(t)}
+document.getElementById('bform').addEventListener('submit',e=>{e.preventDefault();
+ const n=document.getElementById('bName').value.trim(),d=document.getElementById('bDate').value,err=document.getElementById('bErr');
+ if(!n||!d){err.style.display="block";return}err.style.display="none";
+ const sv=SVC[lang][document.getElementById('bSvc').value],tm=slots()[document.getElementById('bTime').value][lang],nt=document.getElementById('bNote').value.trim();
+ const dt=new Date(d+"T12:00:00"),day=dt.toLocaleDateString(lang==="ar"?"ar-SA-u-ca-gregory":"en-GB",{weekday:"long",day:"numeric",month:"long"});
+ const msg=lang==="ar"?`السلام عليكم، أبي أحجز موعد في صالون ماربا 🌸\nالاسم: ${n}\nالخدمة: ${sv}\nاليوم: ${day}\nالوقت: ${tm}`+(nt?`\nملاحظات: ${nt}`:""):`Hello, I'd like to book at Marimba Salon 🌸\nName: ${n}\nService: ${sv}\nDay: ${day}\nTime: ${tm}`+(nt?`\nNotes: ${nt}`:"");
+ window.open("https://wa.me/966552270093?text="+encodeURIComponent(msg),"_blank")});
 document.getElementById('langBtn').onclick=()=>{lang=lang==="en"?"ar":"en";render()};
 document.getElementById('yr').textContent=new Date().getFullYear();
 render();
-["copy","cut","dragstart","selectstart"].forEach(ev=>document.addEventListener(ev,e=>e.preventDefault()));
+["copy","cut","dragstart","selectstart"].forEach(ev=>document.addEventListener(ev,e=>{if(e.target.closest&&e.target.closest("input,select,textarea"))return;e.preventDefault()}));
 document.addEventListener("keydown",e=>{const k=e.key.toLowerCase();
+ if(e.target.closest&&e.target.closest("input,textarea")&&!["s","u","p"].includes(k))return;
  if(e.key==="F12"||((e.ctrlKey||e.metaKey)&&["s","u","p","c","a"].includes(k))||((e.ctrlKey||e.metaKey)&&e.shiftKey&&["i","j","c"].includes(k)))e.preventDefault()});
 setInterval(()=>{let w=document.getElementById("wm");
  if(!w||getComputedStyle(w).display==="none"||getComputedStyle(w).opacity<0.05){if(w)w.remove();w=document.createElement("div");w.className="wm";w.id="wm";w.style.cssText="display:block!important;opacity:.12!important";document.body.appendChild(w)}
