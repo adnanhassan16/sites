@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marimba Salon | Women's Beauty Salon, Riyadh</title>
+<meta name="description" content="Marimba Salon in Al Maather Al Shamali, Riyadh. Haircuts, blow-dry, colour, nails, makeup, lashes and facials. Open daily 1 PM to 10 PM. Book on WhatsApp.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@400;500;600&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--rose:#c0587a;--rose-d:#8e3556;--blush:#fbeff2;--petal:#f6dde4;--cream:#fffaf8;--ink:#3a2229;--muted:#8a6b74;--line:#f0d9e0;--gold:#c99a52;--serif:'Cormorant Garamond',Georgia,serif;--f:'Jost',system-ui,sans-serif}
+html[lang=ar]{--serif:'Tajawal',sans-serif;--f:'Tajawal',sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--f);color:var(--ink);background:var(--cream);line-height:1.6;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.demo-bar{position:sticky;top:0;z-index:40;background:var(--gold);color:#2b1a00;text-align:center;font-size:.84rem;font-weight:600;padding:7px 12px}
+nav{position:sticky;top:34px;z-index:20;background:rgba(255,250,248,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+@media(max-width:600px){nav{top:56px}}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:66px;gap:14px}
+.logo{font-family:'Cormorant Garamond',serif;font-size:1.7rem;font-weight:700;text-decoration:none;color:var(--rose-d);letter-spacing:1px}
+html[lang=ar] .logo{font-family:'Tajawal',sans-serif;letter-spacing:0}
+.logo small{display:block;font-family:var(--f);font-size:.62rem;letter-spacing:3px;color:var(--muted);margin-top:-6px;font-weight:500}
+.links{display:flex;gap:22px;align-items:center;font-size:.93rem}
+.links a{text-decoration:none;color:var(--muted)}
+.links a:hover{color:var(--rose)}
+.lang{border:1.5px solid var(--line);background:#fff;border-radius:20px;padding:5px 14px;cursor:pointer;font:inherit;font-size:.85rem;color:var(--rose-d)}
+@media(max-width:760px){.links a.hide-sm{display:none}}
+
+.hero{position:relative;overflow:hidden;background:radial-gradient(circle at 85% 15%,var(--petal),transparent 45%),radial-gradient(circle at 5% 95%,#f3e2d3,transparent 45%),var(--blush)}
+.hero .wrap{display:grid;grid-template-columns:1.25fr 1fr;gap:44px;align-items:center;padding:90px 22px 100px}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr;padding:60px 22px 70px}}
+.eyebrow{color:var(--rose);font-weight:600;font-size:.78rem;text-transform:uppercase;letter-spacing:3px}
+html[lang=ar] .eyebrow{letter-spacing:0;font-size:.95rem}
+h1{font-family:var(--serif);font-size:clamp(2.5rem,5.6vw,4.3rem);line-height:1.05;margin:16px 0 18px;font-weight:600;color:var(--rose-d)}
+html[lang=ar] h1{line-height:1.3;font-weight:800}
+h1 em{color:var(--gold);font-style:italic}
+html[lang=ar] h1 em{font-style:normal}
+.lead{font-size:1.07rem;color:var(--muted);max-width:520px}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 26px;border-radius:40px;font-weight:600;text-decoration:none;font-size:.96rem;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.primary{background:var(--rose);color:#fff}
+.btn.wa{background:#25d366;color:#fff}
+.card{background:#fff;border-radius:28px;padding:30px;box-shadow:0 24px 60px rgba(142,53,86,.14);border:1px solid var(--line);text-align:center}
+.card .big{font-family:'Cormorant Garamond',serif;font-size:4rem;font-weight:700;color:var(--rose);line-height:1}
+.stars{color:var(--gold);letter-spacing:3px}
+.card hr{border:0;border-top:1px solid var(--line);margin:18px 0}
+.status{display:inline-block;padding:4px 12px;border-radius:12px;font-size:.8rem;font-weight:600}
+.status.on{background:#dcfce7;color:#15803d}.status.off{background:var(--blush);color:var(--muted)}
+.women{display:inline-block;margin-top:12px;font-size:.85rem;color:var(--rose-d);background:var(--blush);padding:4px 12px;border-radius:12px}
+
+section{padding:86px 0}
+h2{font-family:var(--serif);font-size:clamp(2rem,3.8vw,2.8rem);margin:8px 0 12px;font-weight:600;color:var(--rose-d)}
+html[lang=ar] h2{font-weight:800}
+.sub{color:var(--muted);max-width:620px}
+.center{text-align:center}.center .sub{margin:0 auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;margin-top:42px;text-align:start}
+.svc{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px;transition:.2s}
+.svc:hover{border-color:var(--rose);transform:translateY(-3px);box-shadow:0 12px 30px rgba(142,53,86,.08)}
+.svc .ic{width:50px;height:50px;border-radius:50%;background:var(--blush);display:grid;place-items:center;font-size:1.5rem}
+.svc h3{font-family:var(--serif);font-size:1.35rem;margin:14px 0 4px;color:var(--ink)}
+html[lang=ar] .svc h3{font-size:1.15rem;font-weight:700}
+.svc p{color:var(--muted);font-size:.92rem}
+
+.why{background:linear-gradient(135deg,var(--rose-d),#5e2138);color:#fff}
+.why h2{color:#fff}.why .sub{color:rgba(255,255,255,.78)}.why .eyebrow{color:#f2c98b}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;margin-top:40px}
+.stats div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:20px;padding:24px}
+.stats b{display:block;font-family:'Cormorant Garamond',serif;font-size:2.3rem;color:#f2c98b}
+.stats span{opacity:.88;font-size:.93rem}
+
+.rev{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px}
+.rev q{display:block;margin:10px 0 14px;font-size:1.02rem;quotes:"“" "”"}
+.rev cite{color:var(--muted);font-style:normal;font-size:.86rem}
+
+.visit{display:grid;grid-template-columns:1fr 1.2fr;gap:30px;margin-top:38px}
+@media(max-width:860px){.visit{grid-template-columns:1fr}}
+.info{background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px}
+.info h3{font-size:1rem;margin:16px 0 4px;color:var(--rose-d)}
+.info h3:first-child{margin-top:0}
+.hours{width:100%;border-collapse:collapse;font-size:.93rem}
+.hours td{padding:6px 0;border-bottom:1px dashed var(--line)}
+.hours td:last-child{text-align:end;color:var(--muted)}
+.hours tr.today td{font-weight:600;color:var(--rose)}
+.map{position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line);min-height:360px}
+.map iframe{width:100%;height:100%;min-height:360px;border:0;pointer-events:none}
+.map a{position:absolute;inset:0;display:flex;align-items:flex-end;justify-content:center;padding:18px;text-decoration:none}
+.cta{background:linear-gradient(120deg,var(--rose),var(--rose-d));color:#fff;border-radius:28px;padding:50px 42px;display:flex;justify-content:space-between;align-items:center;gap:26px;flex-wrap:wrap}
+.cta h2{color:#fff;margin:0 0 6px}.cta p{opacity:.88}
+.cta .btn{background:#fff;color:var(--rose-d)}
+footer{border-top:1px solid var(--line);padding:34px 0;color:var(--muted);font-size:.88rem}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.float-wa{position:fixed;bottom:22px;inset-inline-end:22px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 20px rgba(0,0,0,.2)}
+.float-wa svg{width:30px;height:30px;fill:#fff}
+.wm{position:fixed;inset:0;z-index:35;pointer-events:none;opacity:.12;
+ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='340' height='200'%3E%3Ctext x='20' y='120' transform='rotate(-25 170 100)' font-family='Arial' font-size='22' font-weight='700' fill='%238e3556'%3EPREVIEW %C2%B7 Designed by Adnan%3C/text%3E%3C/svg%3E")}
+@media print{body *{display:none!important}body::after{content:"Preview only. Contact Adnan to purchase this website.";display:block;padding:40px;font:20px sans-serif}}
+</style>
+</head>
+<body oncontextmenu="return false">
+<div class="demo-bar" data-i="demoBar">Website preview designed by Adnan for Marimba Salon · Not for use without permission</div>
+<div class="wm" id="wm"></div>
+
+<nav>
+  <div class="wrap">
+    <a href="#top" class="logo"><span data-i="brand">Marimba</span><small data-i="brandSub">BEAUTY SALON</small></a>
+    <div class="links">
+      <a href="#services" class="hide-sm" data-i="navSvc">Services</a>
+      <a href="#reviews" class="hide-sm" data-i="navRev">Reviews</a>
+      <a href="#visit" class="hide-sm" data-i="navVisit">Visit</a>
+      <button class="lang" id="langBtn" type="button">العربية</button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow" data-i="eyebrow">Women's beauty salon · Al Maather, Riyadh</div>
+      <h1 data-i="h1">Your hair, nails &amp; glow, <em>done beautifully</em></h1>
+      <p class="lead" data-i="lead">A calm, elegant salon where our stylists take time to understand what you want, from a fresh cut and blow-dry to colour, nails and makeup for your special day.</p>
+      <div class="btns">
+        <a class="btn wa" href="https://wa.me/966552270093?text=Hello%2C%20I%20would%20like%20to%20book%20an%20appointment" target="_blank" rel="noopener" data-i="ctaBook">Book on WhatsApp</a>
+        <a class="btn primary" href="tel:+966552270093" data-i="ctaCall">Call 055 227 0093</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="big">4.5</div>
+      <div class="stars">★★★★★</div>
+      <div style="color:var(--muted);font-size:.92rem;margin-top:6px" data-i="revCount">from 600+ Google reviews</div>
+      <hr>
+      <span class="status off" id="status">…</span>
+      <p style="margin-top:10px;font-weight:600" data-i="daily">Open daily · 1:00 PM – 10:00 PM</p>
+      <span class="women" data-i="women">Ladies only</span>
+    </div>
+  </div>
+</header>
+
+<section id="services">
+  <div class="wrap center">
+    <div class="eyebrow" data-i="svcEyebrow">Our services</div>
+    <h2 data-i="svcTitle">Everything for your beauty, under one roof</h2>
+    <p class="sub" data-i="svcSub">Message us for today's prices and offers.</p>
+    <div class="grid">
+      <div class="svc"><div class="ic">✂️</div><h3 data-i="s1">Haircut &amp; blow-dry</h3><p data-i="s1p">Precise cuts and smooth, long-lasting blow-dry by our stylists.</p></div>
+      <div class="svc"><div class="ic">🎨</div><h3 data-i="s2">Hair colour</h3><p data-i="s2p">Roots, full colour, highlights and toning, matched to you.</p></div>
+      <div class="svc"><div class="ic">💅</div><h3 data-i="s3">Nails</h3><p data-i="s3p">Manicure, pedicure and gel polish in a wide choice of colours.</p></div>
+      <div class="svc"><div class="ic">💄</div><h3 data-i="s4">Makeup &amp; hairstyling</h3><p data-i="s4p">Soft or glam looks and hairstyles for events and occasions.</p></div>
+      <div class="svc"><div class="ic">👁️</div><h3 data-i="s5">Lashes &amp; brows</h3><p data-i="s5p">Lash services, brow shaping and tinting.</p></div>
+      <div class="svc"><div class="ic">🌸</div><h3 data-i="s6">Facials &amp; waxing</h3><p data-i="s6p">Skin cleansing, facials and gentle hair removal.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="why">
+  <div class="wrap">
+    <div class="eyebrow" data-i="whyEyebrow">Why Marimba</div>
+    <h2 data-i="whyTitle">A quiet place to be pampered</h2>
+    <p class="sub" data-i="whySub">Guests love our calm, tidy salon, our friendly reception, and stylists who listen.</p>
+    <div class="stats">
+      <div><b>4.5★</b><span data-i="st1">Google rating</span></div>
+      <div><b>600+</b><span data-i="st2">guest reviews</span></div>
+      <div><b>7</b><span data-i="st3">days a week, 1 PM – 10 PM</span></div>
+      <div><b>☕</b><span data-i="st4">relaxing space with coffee</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap center">
+    <div class="eyebrow" data-i="revEyebrow">Guest love</div>
+    <h2 data-i="revTitle">What our guests say</h2>
+    <div class="grid">
+      <div class="rev"><div class="stars">★★★★★</div><q data-i="r1">I had a hair blow dry and my nails done, and I'm really happy with the outcome. This is my second time and still worth it.</q><cite>Yara J. · Google</cite></div>
+      <div class="rev"><div class="stars">★★★★★</div><q data-i="r2">The place is beautiful, tidy and quiet, with a very relaxing atmosphere and a wide variety of manicure options.</q><cite>Google review</cite></div>
+      <div class="rev"><div class="stars">★★★★★</div><q data-i="r3">The salon is nice and clean. I got my hair cut and blow-dried, and she's amazing.</q><cite>Wedad H. · Google</cite></div>
+    </div>
+  </div>
+</section>
+
+<section id="visit" style="padding-top:10px">
+  <div class="wrap">
+    <div class="eyebrow" data-i="visitEyebrow">Visit us</div>
+    <h2 data-i="visitTitle">Find us in Al Maather</h2>
+    <div class="visit">
+      <div class="info">
+        <h3 data-i="addrH">Address</h3>
+        <p data-i="addr">Near 3075 Prince Sultan bin Abdulaziz Rd, Al Maather Al Shamali, Riyadh</p>
+        <h3 data-i="phoneH">Bookings</h3>
+        <p><a href="tel:+966552270093" dir="ltr">055 227 0093</a></p>
+        <h3 data-i="hoursH">Opening hours</h3>
+        <table class="hours" id="hours"></table>
+        <div class="btns"><a class="btn primary" href="https://maps.google.com/?cid=7274070714438328219" target="_blank" rel="noopener" data-i="dir">Get directions</a></div>
+      </div>
+      <div class="map"><iframe loading="lazy" title="Map" src="https://maps.google.com/maps?q=24.6838034,46.6738875&z=17&output=embed"></iframe><a href="https://maps.google.com/?cid=7274070714438328219" target="_blank" rel="noopener" aria-label="Open in Google Maps"><span class="btn primary" data-i="mapBtn">📍 Open Marimba Salon in Google Maps</span></a></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="cta">
+      <div><h2 data-i="ctaTitle">Treat yourself today</h2><p data-i="ctaSub">Send us a WhatsApp and we'll book a time that suits you.</p></div>
+      <a class="btn" href="https://wa.me/966552270093?text=Hello%2C%20I%20would%20like%20to%20book%20an%20appointment" target="_blank" rel="noopener" data-i="ctaBook2">Book an appointment</a>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap"><div>© <span id="yr"></span> <span data-i="foot">Marimba Salon · Al Maather Al Shamali, Riyadh</span></div><div dir="ltr">+966 55 227 0093</div></div></footer>
+
+<a class="float-wa" href="https://wa.me/966552270093" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-1 1.2-.4.2-.7.1a8.2 8.2 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.5 13.5 0 0 0 5.2 4.6c1.9.8 2.7.9 3.6.7a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.1-.3-.2-.6-.3zM12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm8.4-18.2A11.8 11.8 0 0 0 1.7 17.8L0 24l6.3-1.7A11.8 11.8 0 0 0 23.8 12a11.7 11.7 0 0 0-3.4-8.4z"/></svg></a>
+
+<script>
+const AR={demoBar:"نسخة تجريبية من تصميم عدنان لصالون ماربا · لا يجوز استخدامها بدون إذن",
+brand:"ماربا",brandSub:"صالون تجميل نسائي",navSvc:"خدماتنا",navRev:"التقييمات",navVisit:"زورونا",
+eyebrow:"صالون تجميل نسائي · المعذر، الرياض",
+h1:"شعرك وأظافرك وإطلالتك <em>بأجمل لمسة</em>",
+lead:"صالون هادئ وأنيق، فريقنا يسمعك ويفهم اللي تبينه، من قصة واستشوار إلى الصبغة والأظافر والمكياج ليومك المميز.",
+ctaBook:"احجزي عبر واتساب",ctaCall:"اتصلي ٠٥٥٢٢٧٠٠٩٣",revCount:"من أكثر من ٦٠٠ تقييم على قوقل",
+daily:"مفتوح يوميًا · ١ ظهرًا – ١٠ مساءً",women:"للسيدات فقط",
+svcEyebrow:"خدماتنا",svcTitle:"كل ما يخص جمالك في مكان واحد",svcSub:"راسلينا لمعرفة أسعار وعروض اليوم.",
+s1:"قص واستشوار",s1p:"قصات دقيقة واستشوار ناعم وثابت على يد مصففاتنا.",
+s2:"صبغات الشعر",s2p:"صبغة جذور، صبغة كاملة، خصل وتونر حسب ما يناسبك.",
+s3:"الأظافر",s3p:"مناكير وباديكير وجل بألوان كثيرة.",
+s4:"مكياج وتسريحات",s4p:"إطلالات ناعمة أو سهرة وتسريحات للمناسبات.",
+s5:"رموش وحواجب",s5p:"خدمات الرموش وتشكيل وتشقير الحواجب.",
+s6:"بشرة وإزالة شعر",s6p:"تنظيف بشرة وعناية بالوجه وإزالة شعر لطيفة.",
+whyEyebrow:"لماذا ماربا",whyTitle:"مكان هادئ لدلالك",whySub:"ضيوفنا يحبون هدوء ونظافة الصالون، والاستقبال الودود، ومصففات يسمعون لك.",
+st1:"تقييم قوقل",st2:"تقييم من الضيوف",st3:"أيام في الأسبوع، ١ ظهرًا – ١٠ مساءً",st4:"أجواء مريحة مع القهوة",
+revEyebrow:"آراء ضيوفنا",revTitle:"ماذا تقول ضيوفنا",
+r1:"سويت استشوار وأظافر وأنا مرة راضية عن النتيجة. هذي ثاني مرة وما زال يستاهل.",
+r2:"المكان جميل جدًا ومرتب وهادئ، والأجواء مريحة جدًا، وعندهم خيارات متنوعة من المناكير.",
+r3:"الصالون حلو ونظيف، قصيت شعري وسويت استشوار، ما شاء الله مبدعة.",
+visitEyebrow:"زورونا",visitTitle:"تجدينا في المعذر",addrH:"العنوان",addr:"بالقرب من ٣٠٧٥ طريق الأمير سلطان بن عبدالعزيز، المعذر الشمالي، الرياض",
+phoneH:"الحجز",hoursH:"أوقات العمل",dir:"احصلي على الاتجاهات",mapBtn:"📍 افتحي صالون ماربا في خرائط قوقل",
+ctaTitle:"دلّلي نفسك اليوم",ctaSub:"أرسلي لنا واتساب ونحجز لك الوقت المناسب.",ctaBook2:"احجزي موعدك",
+foot:"صالون ماربا للتزيين النسائي · المعذر الشمالي، الرياض"};
+const EN={};document.querySelectorAll('[data-i]').forEach(e=>EN[e.dataset.i]=e.innerHTML);
+const DAYS={en:["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],ar:["الأحد","الإثنين","الثلاثاء","الأربعاء","الخميس","الجمعة","السبت"]};
+function now(){return new Date(new Date().toLocaleString("en-US",{timeZone:"Asia/Riyadh"}))}
+function open(){const h=now().getHours();return h>=13&&h<22}
+let lang="en";
+function render(){
+ document.documentElement.lang=lang;document.documentElement.dir=lang==="ar"?"rtl":"ltr";
+ document.querySelectorAll('[data-i]').forEach(e=>{const k=e.dataset.i;e.innerHTML=lang==="ar"&&AR[k]?AR[k]:EN[k]});
+ document.getElementById('langBtn').textContent=lang==="ar"?"English":"العربية";
+ const t=now().getDay();
+ document.getElementById('hours').innerHTML=[6,0,1,2,3,4,5].map(j=>`<tr class="${j===t?'today':''}"><td>${DAYS[lang][j]}</td><td dir="ltr">1:00 PM – 10:00 PM</td></tr>`).join('');
+ const s=document.getElementById('status'),o=open();s.className="status "+(o?"on":"off");
+ s.textContent=o?(lang==="ar"?"● مفتوح الآن":"● Open now"):(lang==="ar"?"مغلق الآن · يفتح ١ ظهرًا":"Closed now · opens 1 PM");
+}
+document.getElementById('langBtn').onclick=()=>{lang=lang==="en"?"ar":"en";render()};
+document.getElementById('yr').textContent=new Date().getFullYear();
+render();
+["copy","cut","dragstart","selectstart"].forEach(ev=>document.addEventListener(ev,e=>e.preventDefault()));
+document.addEventListener("keydown",e=>{const k=e.key.toLowerCase();
+ if(e.key==="F12"||((e.ctrlKey||e.metaKey)&&["s","u","p","c","a"].includes(k))||((e.ctrlKey||e.metaKey)&&e.shiftKey&&["i","j","c"].includes(k)))e.preventDefault()});
+setInterval(()=>{let w=document.getElementById("wm");
+ if(!w||getComputedStyle(w).display==="none"||getComputedStyle(w).opacity<0.05){if(w)w.remove();w=document.createElement("div");w.className="wm";w.id="wm";w.style.cssText="display:block!important;opacity:.12!important";document.body.appendChild(w)}
+ if(!document.querySelector(".demo-bar")){const b=document.createElement("div");b.className="demo-bar";b.textContent="Website preview designed by Adnan · Not for use without permission";document.body.prepend(b)}},1500);
+</script>
+</body>
+</html>
